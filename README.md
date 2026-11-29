@@ -15,3 +15,7 @@ J'ai récemment co-développé **[Extended-Inputbox](https://github.com/janusdev
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 </div>
+
+
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=janusdevikidia)](https://github.com/stats-organization/github-stats-extended)
+
