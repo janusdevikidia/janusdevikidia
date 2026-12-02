@@ -21,3 +21,4 @@ J'ai récemment co-développé **[Extended-Inputbox](https://github.com/janusdev
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=janusdevikidia)](https://git.io/streak-stats)
 
+[![janusdevikidia's GitHub stats](https://gitshine.com/card/janusdevikidia)](https://gitshine.com/stats/janusdevikidia)
