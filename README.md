@@ -16,9 +16,4 @@ J'ai récemment co-développé **[Extended-Inputbox](https://github.com/janusdev
 
 </div>
 
-
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=janusdevikidia)](https://github.com/stats-organization/github-stats-extended)
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=janusdevikidia)](https://git.io/streak-stats)
-
 [![janusdevikidia's GitHub stats](https://gitshine.com/card/janusdevikidia)](https://gitshine.com/stats/janusdevikidia)
